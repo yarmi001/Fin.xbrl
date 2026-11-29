@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<link:linkbase
+    xmlns:link="http://www.xbrl.org/2003/linkbase"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:fin="http://fin.xbrl.local/taxonomy/2024">
+
+  <link:roleRef roleURI="http://fin.xbrl.local/role/statement" xlink:type="simple" xlink:href="fin-entry.xsd#statement"/>
+
+  <link:presentationLink xlink:type="extended" xlink:role="http://fin.xbrl.local/role/statement">
+    <link:loc xlink:type="locator" xlink:href="fin-entry.xsd#fin_Assets" xlink:label="Assets"/>
+    <link:loc xlink:type="locator" xlink:href="fin-entry.xsd#fin_Liabilities" xlink:label="Liabilities"/>
+    <link:loc xlink:type="locator" xlink:href="fin-entry.xsd#fin_Equity" xlink:label="Equity"/>
+    <link:loc xlink:type="locator" xlink:href="fin-entry.xsd#fin_Revenue" xlink:label="Revenue"/>
+    <link:loc xlink:type="locator" xlink:href="fin-entry.xsd#fin_NetIncome" xlink:label="NetIncome"/>
+  </link:presentationLink>
+
+</link:linkbase>

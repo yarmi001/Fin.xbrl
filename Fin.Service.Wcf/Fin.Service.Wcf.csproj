@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{A9999999-9999-9999-9999-999999999999}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>Fin.Service.Wcf</RootNamespace>
+    <AssemblyName>Fin.Service.Wcf</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <LangVersion>7.3</LangVersion>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="NLog">
+      <HintPath>..\packages\NLog.5.2.8\lib\net46\NLog.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Fin.Core\Fin.Core.csproj">
+      <Project>{A1111111-1111-1111-1111-111111111111}</Project>
+      <Name>Fin.Core</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Fin.Contracts\Fin.Contracts.csproj">
+      <Project>{A8888888-8888-8888-8888-888888888888}</Project>
+      <Name>Fin.Contracts</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Fin.Data\Fin.Data.csproj">
+      <Project>{A2222222-2222-2222-2222-222222222222}</Project>
+      <Name>Fin.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Fin.Build\Fin.Build.csproj">
+      <Project>{A4444444-4444-4444-4444-444444444444}</Project>
+      <Name>Fin.Build</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Fin.Validation\Fin.Validation.csproj">
+      <Project>{A5555555-5555-5555-5555-555555555555}</Project>
+      <Name>Fin.Validation</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Fin.Xbrl\Fin.Xbrl.csproj">
+      <Project>{A6666666-6666-6666-6666-666666666666}</Project>
+      <Name>Fin.Xbrl</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="BuildService.cs" />
+    <Compile Include="ValidationService.cs" />
+    <Compile Include="XbrlService.cs" />
+    <Compile Include="SecurityHelper.cs" />
+    <Compile Include="DtoMapper.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

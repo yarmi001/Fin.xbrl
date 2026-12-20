@@ -1,0 +1,72 @@
+2026-12-20 18:10:47.1577|ERROR|Fin.Service.Wcf|Host failed to start System.InvalidOperationException: A binding instance has already been associated to listen URI 'net.tcp://localhost:8081/Build'. If two endpoints want to share the same ListenUri, they must also share the same binding object instance. The two conflicting endpoints were either specified in AddServiceEndpoint() calls, in a config file, or a combination of AddServiceEndpoint() and config. 
+   at System.ServiceModel.Description.DispatcherBuilder.InitializeServiceHost(ServiceDescription description, ServiceHostBase serviceHost)
+   at System.ServiceModel.ServiceHostBase.InitializeRuntime()
+   at System.ServiceModel.ServiceHostBase.OnBeginOpen()
+   at System.ServiceModel.ServiceHostBase.OnOpen(TimeSpan timeout)
+   at System.ServiceModel.Channels.CommunicationObject.Open(TimeSpan timeout)
+   at System.ServiceModel.Channels.CommunicationObject.Open()
+   at Fin.Service.Wcf.Program.Main(String[] args) in C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Service.Wcf\Program.cs:line 36
+2026-12-20 18:13:22.4213|INFO|Fin.Service.Wcf|Fin.Service.Wcf listening on net.tcp://localhost:8081/{Build,Validation,Xbrl}
+2026-12-20 18:14:22.1346|ERROR|Fin.Service.Wcf|EnqueueBuildAsync failed Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-01017: invalid username/password; logon denied
+   at OracleInternal.ConnectionPool.PoolManager`3.Get(ConnectionString csWithDiffOrNewPwd, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OraclePoolManager.Get(ConnectionString csWithNewPassword, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OracleConnectionDispenser`3.Get(ConnectionString cs, PM conPM, ConnectionString pmCS, SecureString securedPassword, SecureString securedProxyPassword, OracleConnection connRefForCriteria)
+   at Oracle.ManagedDataAccess.Client.OracleConnection.Open()
+   at Fin.Data.Oracle.OracleUnitOfWork.EnsureOpen() in C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Data\Oracle\OracleUnitOfWork.cs:line 110
+   at Fin.Data.Oracle.OracleUnitOfWork.get_Reports() in C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Data\Oracle\OracleUnitOfWork.cs:line 39
+   at Fin.Build.ReportBuilder..ctor(IUnitOfWork uow, ILogger logger) in C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Build\ReportBuilder.cs:line 30
+   at Fin.Service.Wcf.BuildService.<EnqueueBuildAsync>d__3.MoveNext() in C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Service.Wcf\BuildService.cs:line 32
+2026-12-20 18:14:22.3088|ERROR|Fin.Service.Wcf|EnqueueBuildAsync failed Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-01017: invalid username/password; logon denied
+   at OracleInternal.ConnectionPool.PoolManager`3.Get(ConnectionString csWithDiffOrNewPwd, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OraclePoolManager.Get(ConnectionString csWithNewPassword, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OracleConnectionDispenser`3.Get(ConnectionString cs, PM conPM, ConnectionString pmCS, SecureString securedPassword, SecureString securedProxyPassword, OracleConnection connRefForCriteria)
+   at Oracle.ManagedDataAccess.Client.OracleConnection.Open()
+   at Fin.Data.Oracle.OracleUnitOfWork.EnsureOpen() in C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Data\Oracle\OracleUnitOfWork.cs:line 110
+   at Fin.Data.Oracle.OracleUnitOfWork.get_Reports() in C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Data\Oracle\OracleUnitOfWork.cs:line 39
+   at Fin.Build.ReportBuilder..ctor(IUnitOfWork uow, ILogger logger) in C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Build\ReportBuilder.cs:line 30
+   at Fin.Service.Wcf.BuildService.<EnqueueBuildAsync>d__3.MoveNext() in C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Service.Wcf\BuildService.cs:line 32
+2026-12-20 18:16:23.2620|INFO|Fin.Service.Wcf|Fin.Service.Wcf listening on net.tcp://localhost:8081/{Build,Validation,Xbrl}
+2026-12-20 18:19:32.9607|INFO|Fin.Service.Wcf|Fin.Service.Wcf listening on net.tcp://localhost:8081/{Build,Validation,Xbrl}
+2026-12-20 18:20:04.2317|ERROR|Fin.Service.Wcf|EnqueueBuildAsync failed Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-01017: invalid username/password; logon denied
+   at OracleInternal.ConnectionPool.PoolManager`3.Get(ConnectionString csWithDiffOrNewPwd, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OraclePoolManager.Get(ConnectionString csWithNewPassword, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OracleConnectionDispenser`3.Get(ConnectionString cs, PM conPM, ConnectionString pmCS, SecureString securedPassword, SecureString securedProxyPassword, OracleConnection connRefForCriteria)
+   at Oracle.ManagedDataAccess.Client.OracleConnection.Open()
+   at Fin.Data.Oracle.OracleUnitOfWork.EnsureOpen() in C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Data\Oracle\OracleUnitOfWork.cs:line 110
+   at Fin.Data.Oracle.OracleUnitOfWork.get_Reports() in C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Data\Oracle\OracleUnitOfWork.cs:line 39
+   at Fin.Build.ReportBuilder..ctor(IUnitOfWork uow, ILogger logger) in C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Build\ReportBuilder.cs:line 30
+   at Fin.Service.Wcf.BuildService.<EnqueueBuildAsync>d__3.MoveNext() in C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Service.Wcf\BuildService.cs:line 32
+2026-12-20 18:24:58.6156|INFO|Fin.Service.Wcf|Fin.Service.Wcf listening on net.tcp://localhost:8081/{Build,Validation,Xbrl}
+2026-12-20 18:25:06.3395|ERROR|Fin.Service.Wcf|EnqueueBuildAsync failed Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-01017: invalid username/password; logon denied
+   at OracleInternal.ConnectionPool.PoolManager`3.Get(ConnectionString csWithDiffOrNewPwd, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OraclePoolManager.Get(ConnectionString csWithNewPassword, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OracleConnectionDispenser`3.Get(ConnectionString cs, PM conPM, ConnectionString pmCS, SecureString securedPassword, SecureString securedProxyPassword, OracleConnection connRefForCriteria)
+   at Oracle.ManagedDataAccess.Client.OracleConnection.Open()
+   at Fin.Data.Oracle.OracleUnitOfWork.EnsureOpen() in C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Data\Oracle\OracleUnitOfWork.cs:line 110
+   at Fin.Data.Oracle.OracleUnitOfWork.get_Reports() in C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Data\Oracle\OracleUnitOfWork.cs:line 39
+   at Fin.Build.ReportBuilder..ctor(IUnitOfWork uow, ILogger logger) in C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Build\ReportBuilder.cs:line 30
+   at Fin.Service.Wcf.BuildService.<EnqueueBuildAsync>d__3.MoveNext() in C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Service.Wcf\BuildService.cs:line 32
+2026-12-20 18:31:08.9165|INFO|Fin.Service.Wcf|Fin.Service.Wcf listening on net.tcp://localhost:8081/{Build,Validation,Xbrl}
+2026-12-20 18:31:16.7515|ERROR|Fin.Service.Wcf|EnqueueBuildAsync failed Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-01017: invalid username/password; logon denied
+   at OracleInternal.ConnectionPool.PoolManager`3.Get(ConnectionString csWithDiffOrNewPwd, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OraclePoolManager.Get(ConnectionString csWithNewPassword, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OracleConnectionDispenser`3.Get(ConnectionString cs, PM conPM, ConnectionString pmCS, SecureString securedPassword, SecureString securedProxyPassword, OracleConnection connRefForCriteria)
+   at Oracle.ManagedDataAccess.Client.OracleConnection.Open()
+   at Fin.Data.Oracle.OracleUnitOfWork.EnsureOpen() in C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Data\Oracle\OracleUnitOfWork.cs:line 110
+   at Fin.Data.Oracle.OracleUnitOfWork.get_Reports() in C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Data\Oracle\OracleUnitOfWork.cs:line 39
+   at Fin.Build.ReportBuilder..ctor(IUnitOfWork uow, ILogger logger) in C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Build\ReportBuilder.cs:line 30
+   at Fin.Service.Wcf.BuildService.<EnqueueBuildAsync>d__3.MoveNext() in C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Service.Wcf\BuildService.cs:line 32
+2026-12-20 18:31:21.0805|ERROR|Fin.Service.Wcf|EnqueueBuildAsync failed Oracle.ManagedDataAccess.Client.OracleException (0x80004005): ORA-01017: invalid username/password; logon denied
+   at OracleInternal.ConnectionPool.PoolManager`3.Get(ConnectionString csWithDiffOrNewPwd, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OraclePoolManager.Get(ConnectionString csWithNewPassword, Boolean bGetForApp, OracleConnection connRefForCriteria, String affinityInstanceName, Boolean bForceMatch)
+   at OracleInternal.ConnectionPool.OracleConnectionDispenser`3.Get(ConnectionString cs, PM conPM, ConnectionString pmCS, SecureString securedPassword, SecureString securedProxyPassword, OracleConnection connRefForCriteria)
+   at Oracle.ManagedDataAccess.Client.OracleConnection.Open()
+   at Fin.Data.Oracle.OracleUnitOfWork.EnsureOpen() in C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Data\Oracle\OracleUnitOfWork.cs:line 110
+   at Fin.Data.Oracle.OracleUnitOfWork.get_Reports() in C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Data\Oracle\OracleUnitOfWork.cs:line 39
+   at Fin.Build.ReportBuilder..ctor(IUnitOfWork uow, ILogger logger) in C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Build\ReportBuilder.cs:line 30
+   at Fin.Service.Wcf.BuildService.<EnqueueBuildAsync>d__3.MoveNext() in C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Service.Wcf\BuildService.cs:line 32
+2026-12-20 18:35:31.4009|INFO|Fin.Service.Wcf|Fin.Service.Wcf listening on net.tcp://localhost:8081/{Build,Validation,Xbrl}
+2026-12-20 18:36:24.5429|INFO|Fin.Service.Wcf|Enqueued build job 9884348e-a218-4d3f-b26f-0d2e08fe44f2 for report 1
+2026-12-20 18:36:38.2618|INFO|Fin.Service.Wcf|XBRL instance written to C:\Users\user\Desktop\FR-2024-Q4.xbrl.xml
+2026-12-20 18:36:57.9565|INFO|Fin.Service.Wcf|Enqueued build job 081f9f6e-5515-4f92-b244-cdaa3079e212 for report 1
+2026-12-20 18:37:00.6938|INFO|Fin.Service.Wcf|Validation completed for report 1, findings=3

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Report ScriptLanguage="CSharp" ReportInfo.Created="01/01/2026" ReportInfo.Modified="01/01/2026" ReportInfo.CreatorVersion="2024.2.0.0">
+  <Dictionary>
+    <TableDataSource Name="Header" ReferenceName="Data.Header" DataType="System.Int32" Enabled="true">
+      <Column Name="ReportCode" DataType="System.String"/>
+      <Column Name="Title" DataType="System.String"/>
+      <Column Name="EntityName" DataType="System.String"/>
+      <Column Name="PeriodCode" DataType="System.String"/>
+      <Column Name="Status" DataType="System.String"/>
+    </TableDataSource>
+    <TableDataSource Name="Rows" ReferenceName="Data.Rows" DataType="System.Int32" Enabled="true">
+      <Column Name="FormCode" DataType="System.String"/>
+      <Column Name="FormTitle" DataType="System.String"/>
+      <Column Name="RowCode" DataType="System.String"/>
+      <Column Name="ColumnCode" DataType="System.String"/>
+      <Column Name="ConceptQName" DataType="System.String"/>
+      <Column Name="NumericValue" DataType="System.Decimal"/>
+      <Column Name="StringValue" DataType="System.String"/>
+    </TableDataSource>
+  </Dictionary>
+  <ReportPage Name="Page1" PaperWidth="210" PaperHeight="297" RawPaperSize="9">
+    <ReportTitleBand Name="ReportTitle1" Width="718.2" Height="56.7">
+      <TextObject Name="Text1" Width="718.2" Height="28.35" Text="[Header.Title]" HorzAlign="Center" Font="Arial, 14pt, style=Bold"/>
+      <TextObject Name="Text2" Top="28.35" Width="718.2" Height="18.9" Text="[Header.EntityName] / [Header.PeriodCode] / [Header.Status]" HorzAlign="Center" Font="Arial, 9pt"/>
+    </ReportTitleBand>
+    <PageHeaderBand Name="PageHeader1" Top="60.7" Width="718.2" Height="28.35">
+      <TextObject Name="Text3" Width="100" Height="28.35" Text="Form" Font="Arial, 9pt, style=Bold"/>
+      <TextObject Name="Text4" Left="100" Width="80" Height="28.35" Text="Row" Font="Arial, 9pt, style=Bold"/>
+      <TextObject Name="Text5" Left="180" Width="80" Height="28.35" Text="Col" Font="Arial, 9pt, style=Bold"/>
+      <TextObject Name="Text6" Left="260" Width="200" Height="28.35" Text="Concept" Font="Arial, 9pt, style=Bold"/>
+      <TextObject Name="Text7" Left="460" Width="120" Height="28.35" Text="Value" HorzAlign="Right" Font="Arial, 9pt, style=Bold"/>
+    </PageHeaderBand>
+    <DataBand Name="Data1" Top="93" Width="718.2" Height="22.68" DataSource="Rows">
+      <TextObject Name="Text8" Width="100" Height="22.68" Text="[Rows.FormCode]" Font="Arial, 8pt"/>
+      <TextObject Name="Text9" Left="100" Width="80" Height="22.68" Text="[Rows.RowCode]" Font="Arial, 8pt"/>
+      <TextObject Name="Text10" Left="180" Width="80" Height="22.68" Text="[Rows.ColumnCode]" Font="Arial, 8pt"/>
+      <TextObject Name="Text11" Left="260" Width="200" Height="22.68" Text="[Rows.ConceptQName]" Font="Arial, 8pt"/>
+      <TextObject Name="Text12" Left="460" Width="120" Height="22.68" Text="[Rows.NumericValue]" HorzAlign="Right" Font="Arial, 8pt"/>
+    </DataBand>
+  </ReportPage>
+</Report>

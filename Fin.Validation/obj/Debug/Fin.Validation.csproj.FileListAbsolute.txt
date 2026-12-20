@@ -1,0 +1,9 @@
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Validation\bin\Debug\Fin.Validation.dll
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Validation\bin\Debug\Fin.Validation.pdb
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Validation\bin\Debug\Fin.Core.dll
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Validation\bin\Debug\Fin.Core.pdb
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Validation\obj\Debug\Fin.Validation.csproj.AssemblyReference.cache
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Validation\obj\Debug\Fin.Validation.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Validation\obj\Debug\Fin.Vali.19D4C2F4.Up2Date
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Validation\obj\Debug\Fin.Validation.dll
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Validation\obj\Debug\Fin.Validation.pdb

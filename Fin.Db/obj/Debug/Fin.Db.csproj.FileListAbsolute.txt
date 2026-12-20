@@ -1,0 +1,11 @@
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Db\bin\Debug\Migrations\V001__schema.sql
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Db\bin\Debug\Migrations\V002__pkg_report_build.sql
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Db\bin\Debug\Migrations\V003__pkg_validation.sql
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Db\bin\Debug\Migrations\V004__pkg_xbrl_export.sql
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Db\bin\Debug\Migrations\V005__seed.sql
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Db\bin\Debug\Fin.Db.dll
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Db\bin\Debug\Fin.Db.pdb
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Db\obj\Debug\Fin.Db.csproj.AssemblyReference.cache
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Db\obj\Debug\Fin.Db.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Db\obj\Debug\Fin.Db.dll
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Db\obj\Debug\Fin.Db.pdb

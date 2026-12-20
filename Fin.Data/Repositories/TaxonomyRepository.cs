@@ -5,6 +5,7 @@ using System.Threading.Tasks;
 using Oracle.ManagedDataAccess.Client;
 using Fin.Core.Interfaces;
 using Fin.Core.Models;
+using System.Data.Common;
 
 namespace Fin.Data.Repositories
 {
@@ -117,7 +118,7 @@ namespace Fin.Data.Repositories
                 await _connection.OpenAsync(ct).ConfigureAwait(false);
         }
 
-        private static Taxonomy MapTaxonomy(OracleDataReader reader)
+        private static Taxonomy MapTaxonomy(DbDataReader reader)
         {
             return new Taxonomy
             {

@@ -1,0 +1,13 @@
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Data\obj\Debug\Fin.Data.csproj.AssemblyReference.cache
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Data\obj\Debug\Fin.Data.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Data\bin\Debug\Fin.Data.dll.config
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Data\bin\Debug\Fin.Data.dll
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Data\bin\Debug\Fin.Data.pdb
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Data\bin\Debug\Fin.Core.dll
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Data\bin\Debug\NLog.dll
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Data\bin\Debug\Oracle.ManagedDataAccess.dll
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Data\bin\Debug\Fin.Core.pdb
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Data\bin\Debug\NLog.xml
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Data\obj\Debug\Fin.Data.csproj.Up2Date
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Data\obj\Debug\Fin.Data.dll
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Data\obj\Debug\Fin.Data.pdb

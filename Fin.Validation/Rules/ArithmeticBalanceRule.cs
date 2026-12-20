@@ -28,22 +28,22 @@ namespace Fin.Validation.Rules
 
             var rightTokens = parts[1].Split(new[] { '+' }, StringSplitOptions.RemoveEmptyEntries);
             if (rightTokens.Length == 0)
-                return CreateFinding(rule, "Invalid right-hand expression.", leftRef.FormCode, leftRef.CellRef);
+                return CreateFinding(rule, "Invalid right-hand expression.", leftRef.FormCode, leftRef.Address);
 
             decimal leftValue;
             if (!TryGetNumeric(forms, leftRef, out leftValue))
-                return CreateFinding(rule, "Left-hand cell value is missing.", leftRef.FormCode, leftRef.CellRef);
+                return CreateFinding(rule, "Left-hand cell value is missing.", leftRef.FormCode, leftRef.Address);
 
             decimal rightSum = 0m;
             foreach (var token in rightTokens)
             {
                 var cellRef = ParseCellRef(token.Trim());
                 if (cellRef == null)
-                    return CreateFinding(rule, "Invalid right-hand cell reference: " + token.Trim(), leftRef.FormCode, leftRef.CellRef);
+                    return CreateFinding(rule, "Invalid right-hand cell reference: " + token.Trim(), leftRef.FormCode, leftRef.Address);
 
                 decimal value;
                 if (!TryGetNumeric(forms, cellRef, out value))
-                    return CreateFinding(rule, "Right-hand cell value is missing: " + cellRef.CellRef, cellRef.FormCode, cellRef.CellRef);
+                    return CreateFinding(rule, "Right-hand cell value is missing: " + cellRef.Address, cellRef.FormCode, cellRef.Address);
 
                 rightSum += value;
             }
@@ -53,10 +53,10 @@ namespace Fin.Validation.Rules
                 var message = string.Format(
                     CultureInfo.InvariantCulture,
                     "Arithmetic balance failed: {0}={1} expected sum {2}.",
-                    leftRef.CellRef,
+                    leftRef.Address,
                     leftValue,
                     rightSum);
-                return CreateFinding(rule, message, leftRef.FormCode, leftRef.CellRef);
+                return CreateFinding(rule, message, leftRef.FormCode, leftRef.Address);
             }
 
             return null;
@@ -94,7 +94,7 @@ namespace Fin.Validation.Rules
                 FormCode = parts[0].Trim(),
                 RowCode = parts[1].Trim(),
                 ColumnCode = parts[2].Trim(),
-                CellRef = text
+                Address = text
             };
         }
 
@@ -116,7 +116,7 @@ namespace Fin.Validation.Rules
             public string FormCode { get; set; }
             public string RowCode { get; set; }
             public string ColumnCode { get; set; }
-            public string CellRef { get; set; }
+            public string Address { get; set; }
         }
     }
 }

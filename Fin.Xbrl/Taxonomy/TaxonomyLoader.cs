@@ -6,7 +6,7 @@ namespace Fin.Xbrl.Taxonomy
 {
     public sealed class TaxonomyLoader
     {
-        public TaxonomyModel Load(Taxonomy taxonomy)
+        public TaxonomyModel Load(Fin.Core.Models.Taxonomy taxonomy)
         {
             if (taxonomy == null)
                 throw new ArgumentNullException(nameof(taxonomy));

@@ -1,0 +1,9 @@
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Build\bin\Debug\Fin.Build.dll
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Build\bin\Debug\Fin.Build.pdb
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Build\bin\Debug\Fin.Core.dll
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Build\bin\Debug\Fin.Core.pdb
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Build\obj\Debug\Fin.Build.csproj.AssemblyReference.cache
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Build\obj\Debug\Fin.Build.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Build\obj\Debug\Fin.Build.csproj.Up2Date
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Build\obj\Debug\Fin.Build.dll
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Build\obj\Debug\Fin.Build.pdb

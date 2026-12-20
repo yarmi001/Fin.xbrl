@@ -1,0 +1,11 @@
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Reporting\bin\Debug\Templates\ReportForm.frx
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Reporting\bin\Debug\Fin.Reporting.dll
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Reporting\bin\Debug\Fin.Reporting.pdb
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Reporting\bin\Debug\Fin.Core.dll
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Reporting\bin\Debug\Microsoft.CSharp.dll
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Reporting\bin\Debug\Fin.Core.pdb
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Reporting\obj\Debug\Fin.Reporting.csproj.AssemblyReference.cache
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Reporting\obj\Debug\Fin.Reporting.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Reporting\obj\Debug\Fin.Repo.3DB89A68.Up2Date
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Reporting\obj\Debug\Fin.Reporting.dll
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Reporting\obj\Debug\Fin.Reporting.pdb

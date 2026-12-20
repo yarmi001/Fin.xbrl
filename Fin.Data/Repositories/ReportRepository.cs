@@ -8,6 +8,7 @@ using Oracle.ManagedDataAccess.Types;
 using Fin.Core.Enums;
 using Fin.Core.Interfaces;
 using Fin.Core.Models;
+using System.Data.Common;
 
 namespace Fin.Data.Repositories
 {
@@ -231,7 +232,7 @@ INSERT INTO FIN_XBRL.report_cell (
                 await _connection.OpenAsync(ct).ConfigureAwait(false);
         }
 
-        private static Report MapReport(OracleDataReader reader, bool includeNav)
+        private static Report MapReport(DbDataReader reader, bool includeNav)
         {
             var report = new Report
             {
@@ -288,7 +289,7 @@ INSERT INTO FIN_XBRL.report_cell (
             return report;
         }
 
-        private static ReportCell MapCell(OracleDataReader reader, long formId)
+        private static ReportCell MapCell(DbDataReader reader, long formId)
         {
             return new ReportCell
             {
@@ -310,14 +311,14 @@ INSERT INTO FIN_XBRL.report_cell (
             };
         }
 
-        private static Guid ReadGuid(OracleDataReader reader, string column)
+        private static Guid ReadGuid(DbDataReader reader, string column)
         {
             var ord = reader.GetOrdinal(column);
             var bytes = (byte[])reader.GetValue(ord);
             return new Guid(bytes);
         }
 
-        private static string GetStringOrNull(OracleDataReader reader, string column)
+        private static string GetStringOrNull(DbDataReader reader, string column)
         {
             var ord = reader.GetOrdinal(column);
             return reader.IsDBNull(ord) ? null : reader.GetString(ord);

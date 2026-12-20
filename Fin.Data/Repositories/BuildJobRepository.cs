@@ -7,6 +7,8 @@ using Oracle.ManagedDataAccess.Types;
 using Fin.Core.Enums;
 using Fin.Core.Interfaces;
 using Fin.Core.Models;
+using System.Data.Common;
+
 
 namespace Fin.Data.Repositories
 {
@@ -139,7 +141,7 @@ UPDATE FIN_XBRL.build_job
                 await _connection.OpenAsync(ct).ConfigureAwait(false);
         }
 
-        private static BuildJob Map(OracleDataReader reader)
+        private static BuildJob Map(DbDataReader reader)
         {
             var payloadOrd = reader.GetOrdinal("PAYLOAD_JSON");
             string payload = null;

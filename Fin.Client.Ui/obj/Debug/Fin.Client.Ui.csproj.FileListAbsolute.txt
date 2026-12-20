@@ -1,0 +1,12 @@
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Client.Ui\bin\Debug\Fin.Client.Ui.exe.config
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Client.Ui\bin\Debug\Fin.Client.Ui.exe
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Client.Ui\bin\Debug\Fin.Client.Ui.pdb
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Client.Ui\bin\Debug\Fin.Contracts.dll
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Client.Ui\bin\Debug\Fin.Core.dll
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Client.Ui\bin\Debug\Fin.Contracts.pdb
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Client.Ui\bin\Debug\Fin.Core.pdb
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Client.Ui\obj\Debug\Fin.Client.Ui.csproj.AssemblyReference.cache
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Client.Ui\obj\Debug\Fin.Client.Ui.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Client.Ui\obj\Debug\Fin.Clie.93284BB0.Up2Date
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Client.Ui\obj\Debug\Fin.Client.Ui.exe
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Client.Ui\obj\Debug\Fin.Client.Ui.pdb

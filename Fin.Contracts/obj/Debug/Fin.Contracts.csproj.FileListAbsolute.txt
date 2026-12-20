@@ -1,0 +1,9 @@
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Contracts\bin\Debug\Fin.Contracts.dll
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Contracts\bin\Debug\Fin.Contracts.pdb
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Contracts\bin\Debug\Fin.Core.dll
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Contracts\bin\Debug\Fin.Core.pdb
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Contracts\obj\Debug\Fin.Contracts.csproj.AssemblyReference.cache
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Contracts\obj\Debug\Fin.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Contracts\obj\Debug\Fin.Cont.DA7DE637.Up2Date
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Contracts\obj\Debug\Fin.Contracts.dll
+C:\Users\user\Downloads\123\Fin.xbrl-main\Fin.Contracts\obj\Debug\Fin.Contracts.pdb

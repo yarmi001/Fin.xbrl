@@ -1,6 +1,7 @@
 using System;
 using Fin.Core.Interfaces;
 using NLog;
+using ILogger = Fin.Core.Interfaces.ILogger;
 
 namespace Fin.Data.Logging
 {

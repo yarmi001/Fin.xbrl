@@ -37,7 +37,7 @@ namespace Fin.Validation.Rules
                     rule,
                     "Cross-form cell value is missing.",
                     left.FormCode,
-                    left.CellRef);
+                    left.Address);
             }
 
             if (Math.Abs(leftValue - rightValue) > Tolerance)
@@ -45,11 +45,11 @@ namespace Fin.Validation.Rules
                 var message = string.Format(
                     CultureInfo.InvariantCulture,
                     "Cross-form inconsistency: {0}={1} vs {2}={3}.",
-                    left.CellRef,
+                    left.Address,
                     leftValue,
-                    right.CellRef,
+                    right.Address,
                     rightValue);
-                return CreateFinding(rule, message, left.FormCode, left.CellRef);
+                return CreateFinding(rule, message, left.FormCode, left.Address);
             }
 
             return null;
@@ -87,7 +87,7 @@ namespace Fin.Validation.Rules
                 FormCode = parts[0].Trim(),
                 RowCode = parts[1].Trim(),
                 ColumnCode = parts[2].Trim(),
-                CellRef = text
+                Address = text
             };
         }
 
@@ -109,7 +109,7 @@ namespace Fin.Validation.Rules
             public string FormCode { get; set; }
             public string RowCode { get; set; }
             public string ColumnCode { get; set; }
-            public string CellRef { get; set; }
+            public string Address { get; set; }
         }
     }
 }
